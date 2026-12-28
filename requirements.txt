@@ -1,0 +1,14 @@
+torch
+torchvision
+ftfy
+regex
+tqdm
+packaging
+numpy
+faiss-cpu
+Pillow
+streamlit
+fastapi
+uvicorn
+python-multipart
+git+https://github.com/openai/CLIP.git
